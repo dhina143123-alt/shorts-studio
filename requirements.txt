@@ -1,5 +1,5 @@
 streamlit
-anthropic
+google-genai
 edge-tts
 requests
 pillow
